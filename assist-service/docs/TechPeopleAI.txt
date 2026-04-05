@@ -1,0 +1,117 @@
+﻿Page 1: Company Overview & Employee Policies
+🏢 Company Overview
+Welcome to TechPeople AI Pvt Ltd, a technology-driven company focused on building scalable cloud and AI-based solutions. We are committed to innovation, collaboration, and employee growth.
+________________
+
+
+👨‍💼 Working Hours
+* Standard working hours: 9:30 AM – 6:30 PM
+* Flexible timing allowed between 8:00 AM – 11:00 AM start
+* Work from home allowed based on manager approval
+________________
+
+
+🏖️ Leave Policy
+* Casual Leave: 12 days/year
+* Sick Leave: 10 days/year
+* Earned Leave: 15 days/year
+* Maternity Leave: As per government norms
+* Paternity Leave: 5 days
+________________
+
+
+💻 Work From Home Policy
+* Allowed for up to 2 days per week
+* Must be approved in advance
+* Employees should be available during core hours
+________________
+
+
+🔐 Code of Conduct
+* Maintain professional behavior
+* No harassment or discrimination
+* Follow company data security guidelines
+________________
+________________
+
+
+📘 Page 2: IT Policies & Security Guidelines
+🔐 Information Security Policy
+* Do not share passwords or credentials
+* Use company VPN for remote access
+* Avoid using public Wi-Fi for work
+________________
+
+
+💾 Data Protection
+* Store sensitive data only in approved systems
+* Do not download confidential data to personal devices
+* Follow encryption standards
+________________
+
+
+📧 Email Usage Policy
+* Use official email for company communication
+* Avoid sharing confidential information externally
+* Beware of phishing emails
+________________
+
+
+🖥️ System Usage
+* Install only approved software
+* Do not use company systems for personal illegal activities
+* Regularly update passwords
+________________
+
+
+🚨 Incident Reporting
+* Report security incidents within 24 hours
+* Contact IT support: it-support@technova.com
+________________
+________________
+
+
+📘 Page 3: Careers & Job Opportunities
+🚀 Careers at TechNova
+We are always looking for talented individuals to join our team.
+________________
+
+
+🔍 Current Openings
+🧑‍💻 Software Engineer
+* Experience: 2–5 years
+* Skills: Java, Spring Boot, Microservices
+________________
+
+
+🤖 AI Engineer
+* Experience: 1–4 years
+* Skills: Python, Machine Learning, LLMs
+________________
+
+
+☁️ DevOps Engineer
+* Experience: 3–6 years
+* Skills: AWS, Docker, Kubernetes
+________________
+
+
+📩 Application Process
+1. Apply via careers page
+2. HR screening
+3. Technical interview
+4. Final discussion
+________________
+
+
+🎁 Benefits
+* Health insurance
+* Annual bonus
+* Learning & development budget
+* Flexible work culture
+________________
+
+
+📞 Contact HR
+* Email: hr@technova.com
+* Careers page: www.technova.com/careers
