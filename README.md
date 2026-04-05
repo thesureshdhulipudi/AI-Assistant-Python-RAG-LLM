@@ -504,6 +504,6 @@ For issues or questions, please contact the development team.
 ---
 
 **Last Updated:** April 2026  
-**Version:** 1.0.0
-#   A I - A s s i s t a n t - P y t h o n - R A G - L L M  
+**Version:** 1.0.0   A I - A s s i s t a n t - P y t h o n - R A G - L L M 
+ 
  

@@ -1,0 +1,43 @@
+# Environment Variables (contains secrets)
+.env
+.env.local
+.env.*.local
+.env.production.local
+
+# Backend
+assist-service/.env
+assist-service/.venv/
+assist-service/__pycache__/
+assist-service/*.pyc
+assist-service/*.pyo
+assist-service/.pytest_cache/
+assist-service/.coverage
+assist-service/htmlcov/
+assist-service/build/
+assist-service/dist/
+assist-service/*.egg-info/
+
+# Frontend
+assist-ui/node_modules/
+assist-ui/build/
+assist-ui/.eslintcache
+assist-ui/npm-debug.log
+assist-ui/yarn-error.log
+assist-ui/.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.log
